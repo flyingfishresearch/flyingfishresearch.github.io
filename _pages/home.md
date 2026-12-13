@@ -18,12 +18,24 @@ We develop **cross-medium unmanned systems**, such as the TJ-FlyingFish hybrid a
         <li data-target="#carousel" data-slide-to="4"></li>
         <li data-target="#carousel" data-slide-to="5"></li>
         <li data-target="#carousel" data-slide-to="6"></li>
+        <li data-target="#carousel" data-slide-to="7"></li>
+        <li data-target="#carousel" data-slide-to="8"></li>
+        <li data-target="#carousel" data-slide-to="9"></li>
     </ol>
  
     <!-- Items -->
     <div class="carousel-inner" markdown="0">
         <div class="item active">
+            <img src="{{ site.url }}{{ site.baseurl }}/images/picpic/dishui_lake_2026_group.jpg" width="2000" height="1500" alt="Lab team at Dishui Lake in Shanghai" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%;" />
+        </div>
+        <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/group_photo.jpg" height="4" alt="Lab group photo" />
+        </div>
+        <div class="item">
+            <img src="{{ site.url }}{{ site.baseurl }}/images/picpic/dishui_lake_2026_test_overview.jpg" width="2633" height="1481" alt="Aerial view of the TJ-FlyingFish field trial at Dishui Lake" style="width: 100%; height: 100%; object-fit: cover;" />
+        </div>
+        <div class="item">
+            <img src="{{ site.url }}{{ site.baseurl }}/images/picpic/dishui_lake_2026_vehicle.jpg" width="1397" height="786" alt="TJ-FlyingFish vehicle in the water at Dishui Lake" style="width: 100%; height: 100%; object-fit: cover;" />
         </div>
         <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/group_photo_boat.jpg" height="4" alt="Lab group photo on a boat" />

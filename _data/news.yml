@@ -1,20 +1,44 @@
+- date: December 1, 2026
+  headline: |
+    The TJ-FlyingFish hybrid aerial-aquatic vehicle successfully completed a field trial at Dishui Lake in Shanghai.
+
+    同济飞鱼水空跨介质飞行器在上海滴水湖成功完成了测试。
+
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px;">
+      <img src="/images/picpic/dishui_lake_2026_test_overview.jpg" alt="Aerial view of the TJ-FlyingFish field trial at Dishui Lake" loading="lazy" style="width: 48%; min-width: min(280px, 100%); aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.15);" />
+      <img src="/images/picpic/dishui_lake_2026_vehicle.jpg" alt="TJ-FlyingFish vehicle in the water at Dishui Lake" loading="lazy" style="width: 48%; min-width: min(280px, 100%); aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.15);" />
+      <img src="/images/picpic/dishui_lake_2026_group.jpg" alt="Lab team at Dishui Lake in Shanghai" loading="lazy" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; object-position: center 55%; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.15);" />
+    </div>
+
+- date: November 24, 2026
+  headline: |
+    Congratulations! The paper "A Thrust-Vectoring Aerial–Aquatic Vehicle for Operation in Currents" by Xiangdan Zhao and colleagues has been accepted for publication in **Guidance, Navigation and Control (GNC)**.
+
+    恭喜赵祥丹等人的论文“A Thrust-Vectoring Aerial–Aquatic Vehicle for Operation in Currents”被 **Guidance, Navigation and Control (GNC)** 接收！
+
+- date: November 1, 2026
+  headline: |
+    Congratulations to Ze Qu and coauthors on receiving the **Session Best Presentation Award** and the **Young Researcher Award** at **ISCIIA 2026** for their paper "Cascaded Model Predictive Control for Underwater Motion of an Aerial-Aquatic Quadrotor."
+
+    恭喜曲泽等人的论文“Cascaded Model Predictive Control for Underwater Motion of an Aerial-Aquatic Quadrotor”在 **ISCIIA 2026** 上获得 **Session Best Presentation Award** 和 **Young Researcher Award**！
+
 - date: October 23, 2026
   headline: |
-    Congratulations! Chenxiao Wang's paper "ACAI-3D: An Adaptive Compact Acoustic-Inertial 3-D SLAM for Underwater Vehicles" has been accepted for publication in **IEEE Transactions on Industrial Electronics (IEEE TIE)**.
+    Congratulations! The paper "ACAI-3D: An Adaptive Compact Acoustic-Inertial 3-D SLAM for Underwater Vehicles" by Chenxiao Wang and colleagues has been accepted for publication in **IEEE Transactions on Industrial Electronics (IEEE TIE)**.
 
-    恭喜王晨晓的论文“ACAI-3D: An Adaptive Compact Acoustic-Inertial 3-D SLAM for Underwater Vehicles”被 **IEEE Transactions on Industrial Electronics (IEEE TIE)** 接收！
+    恭喜王晨晓等人的论文“ACAI-3D: An Adaptive Compact Acoustic-Inertial 3-D SLAM for Underwater Vehicles”被 **IEEE Transactions on Industrial Electronics (IEEE TIE)** 接收！
 
 - date: July 16, 2026
   headline: |
-    Congratulations! Shuchen Zhou's paper "Underwater Trajectory Generation via Differential Flatness for an Unmanned Aerial-Aquatic Vehicle" has been accepted for presentation at **IEEE CDC 2026**.
+    Congratulations! The paper "Underwater Trajectory Generation via Differential Flatness for an Unmanned Aerial-Aquatic Vehicle" by Shuchen Zhou and colleagues has been accepted for presentation at **IEEE CDC 2026**.
 
-    恭喜周书臣的论文“Underwater Trajectory Generation via Differential Flatness for an Unmanned Aerial-Aquatic Vehicle”被 **IEEE CDC 2026** 接收！
+    恭喜周书臣等人的论文“Underwater Trajectory Generation via Differential Flatness for an Unmanned Aerial-Aquatic Vehicle”被 **IEEE CDC 2026** 接收！
 
 - date: July 10, 2026
   headline: |
-    Congratulations! Xinkun Wang's paper "Efficient Thrust Vector Allocation for Tilt-Rotor Aerial-Aquatic Vehicle Using Null-Space Parameterized Optimization" has been accepted for presentation at **IEEE/RSJ IROS 2026**.
+    Congratulations! The paper "Efficient Thrust Vector Allocation for Tilt-Rotor Aerial-Aquatic Vehicle Using Null-Space Parameterized Optimization" by Xinkun Wang and colleagues has been accepted for presentation at **IEEE/RSJ IROS 2026**.
 
-    恭喜王歆坤的论文“Efficient Thrust Vector Allocation for Tilt-Rotor Aerial-Aquatic Vehicle Using Null-Space Parameterized Optimization”被 **IEEE/RSJ IROS 2026** 接收！
+    恭喜王歆坤等人的论文“Efficient Thrust Vector Allocation for Tilt-Rotor Aerial-Aquatic Vehicle Using Null-Space Parameterized Optimization”被 **IEEE/RSJ IROS 2026** 接收！
 
 - date: July 2, 2026
   headline: |
